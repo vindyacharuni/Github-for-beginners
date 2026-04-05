@@ -19,7 +19,7 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 ### Vindya Charuni
 - **GitHub Username:** @vindyacharuni
 - **Location:** Kandy
-- **Background:** SE
+- **Background:** version controll
 - **Learning Goals:** SE
 - **Fun Fact:** 
 - **Date Added:** 2026/04/05
